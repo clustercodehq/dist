@@ -12,8 +12,8 @@
       "description": "Set up projects, sync workflows with git, start runs and answer gates in ClusterCode.",
       "source": {
         "source": "archive",
-        "url": "https://github.com/clustercodehq/dist/releases/download/claude-plugin-v1.2.1/clustercode-claude-plugin-1.2.1.zip",
-        "sha256": "f5d1cf43c2bef9bf9097ccb9eb50649161eeb450c174ea3b907f6b2e9c2ad8a9"
+        "url": "https://github.com/clustercodehq/dist/releases/download/claude-plugin-v1.2.2/clustercode-claude-plugin-1.2.2.zip",
+        "sha256": "06027b3b4a5bc4dd4bc2a83f740244d1cf6b396898ccc8397b305e64d7c6d5fe"
       }
     }
   ]
