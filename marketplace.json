@@ -9,11 +9,11 @@
   "plugins": [
     {
       "name": "clustercode",
-      "description": "Set up projects, sync workflows with git, start runs and answer gates in ClusterCode.",
+      "description": "Set up projects, sync workflows with git, start runs, answer gates and run isolated worker machines in ClusterCode.",
       "source": {
         "source": "archive",
-        "url": "https://github.com/clustercodehq/dist/releases/download/claude-plugin-v1.3.2/clustercode-claude-plugin-1.3.2.zip",
-        "sha256": "7692dc04efd974e123d32925e79a0a2c855333c05ff496e08b23a8add7299a10"
+        "url": "https://github.com/clustercodehq/dist/releases/download/claude-plugin-v1.4.0/clustercode-claude-plugin-1.4.0.zip",
+        "sha256": "5f9149d528008b8ab731c3ae7ab757f93bc0d9e3a132ae18d1d9857783067b63"
       }
     }
   ]
